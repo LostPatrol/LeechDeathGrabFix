@@ -1,0 +1,3 @@
+# Keep generated packages and local development notes out of the source release.
+/dist/
+/MEMORY.md
